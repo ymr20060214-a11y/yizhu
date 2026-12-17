@@ -143,7 +143,7 @@ function ticket(){
  items.forEach(([name,ids],i)=>{
   const h=587+i*53
   text(name,44,h,34,ink,'left','sans-serif',500,275);text(ids.reduce((n,j)=>n+c[j],0)+' 克',454,h,33,ink,'right')
-  text(round(ids.reduce((n,j)=>n+foods[j][2]*c[j]/100,0),1).toFixed(1),676,h,35,ink,'right','monospace')
+  text(ids.reduce((n,j)=>n+foods[j][2]*c[j]/100,0).toFixed(2),676,h,35,ink,'right','monospace')
  })
  text(groups[1].map(i=>foods[i][0]+c[i]+'克').join('、'),44,791,27,soft)
  line(817)
